@@ -40,6 +40,7 @@ stars:
 
 HD115617 : http://www.stefanom.org/systemic-online/?sys=HD115617.sys&np=3&P1=38.03395&M1=0.05744582&MA1=207.4915&E1=0.2191318&L1=310.1592&P2=4.214889&M2=0.01697463&MA2=168.6206&E2=0.1588352&L2=96.98034&P3=121.5405&M3=0.06259715&MA3=39.43445&E3=0.3471835&L3=312.1904&o0=0.2338654&o1=0.9886367&im=0  
 (three exoplanets)
+
 HD4208: http://www.stefanom.org/systemic-online/?sys=HD4208.sys&np=1&P1=827.2363&M1=0.8153254&MA1=117.8658&E1=0.04257069&L1=291.2043&o0=-3.503185&o1=-1074.751&im=0 (just one planet- with ~845days, xhi_2=2.16)
 upsilon andromeda: http://www.stefanom.org/systemic-online/?sys=upsand.sys&np=3&P1=4.617096&M1=0.6896304&MA1=36.5806&E1=0.0075106&L1=17.66584&P2=241.3247&M2=1.900743&MA2=36.52155&E2=0.2670773&L2=246.6964&P3=1274.366&M3=3.747593&MA3=231.4644&E3=0.2595119&L3=252.7825&o0=1.98023&im=0
 (three exoplanets-xhi=2.49)
